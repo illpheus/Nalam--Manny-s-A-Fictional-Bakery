@@ -287,3 +287,130 @@ footer p {
     background-color: #d9a066;
     color: #3b2418;
 }
+
+
+
+
+
+#order-form {
+    background-color: #fff8ef;
+    padding: 50px 8%;
+    text-align: center;
+}
+
+#order-form h2 {
+    color: #6b3e26;
+    margin-bottom: 10px;
+}
+
+.order-intro {
+    color: #78685c;
+    margin-bottom: 30px;
+}
+
+.order-container {
+    max-width: 650px;
+    margin: auto;
+    background-color: white;
+    padding: 35px;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+    text-align: left;
+}
+
+.order-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.form-group label {
+    color: #6b3e26;
+    font-weight: bold;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 12px;
+    border: 1px solid #d9c5b3;
+    border-radius: 7px;
+    font-family: "Fraunces", serif;
+    font-size: 15px;
+    background-color: #fffaf5;
+    color: #4a3023;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: #a0522d;
+    box-shadow: 0 0 5px rgba(160, 82, 45, 0.3);
+}
+
+.form-group textarea {
+    resize: vertical;
+}
+
+.order-button {
+    background-color: #6b3e26;
+    color: #fff8ef;
+    padding: 14px;
+    border: none;
+    border-radius: 7px;
+    font-family: "Fraunces", serif;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.order-button:hover {
+    background-color: #d9a066;
+    color: #3b2418;
+    transform: translateY(-2px);
+}
+
+
+
+
+
+
+
+@media (max-width: 768px) {
+
+    .gallery-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .order-container {
+        padding: 25px;
+    }
+
+}
+
+@media (max-width: 500px) {
+
+    .gallery-container {
+        grid-template-columns: 1fr;
+    }
+
+    #gallery,
+    #order-form {
+        padding: 35px 5%;
+    }
+
+    .order-container {
+        padding: 20px;
+    }
+
+}
