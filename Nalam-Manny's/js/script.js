@@ -58,6 +58,7 @@ if (productSelect && quantityInput) {
 
 
 
+
 const pickupDate = document.getElementById("pickup-date");
 
 if (pickupDate) {
